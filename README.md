@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Mostafa Rabea Shabaan
 
-### AI / Machine Learning Engineer · Generative AI · Agentic Systems · RAG · Computer Vision
+### AI / Machine Learning Engineer · Generative AI · Agentic Systems · RAG · NLP & LLM Fine-Tuning
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mostafarabea1212.github.io-7c5cff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mostafarabea1212.github.io)
 [![Email](https://img.shields.io/badge/Email-mostafa6m666%40gmail.com-00e0c6?style=for-the-badge&logo=gmail&logoColor=0a0a0f)](mailto:mostafa6m666@gmail.com)
@@ -15,7 +15,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 **B.Sc. in Artificial Intelligence** — Faculty of Computers and Artificial Intelligence, Minia National University *(Expected 2027)*
-- 🤖 Building end-to-end **Generative AI & ML systems**: **Multi-Agent Systems (LangChain & LangGraph)**, **Production RAG Pipelines**, **LLM Fine-Tuning (LoRA / PEFT / LLaMA-Factory / vLLM)**, and **Real-Time Computer Vision**
+- 🤖 Building end-to-end **Generative AI & ML systems**: **Multi-Agent Systems (LangChain & LangGraph)**, **Production RAG Pipelines**, **LLM Fine-Tuning (LoRA / PEFT / LLaMA-Factory / vLLM)**, and **NLP / BPE Tokenization**
 - 🏅 Certified in **Machine Learning Specialization** & **Deep Learning Specialization** *(DeepLearning.AI — Andrew Ng)*
 - 🚀 Currently working on my graduation project: **[AI Defense Committee](https://github.com/MostafaRabea1212/Graduation-project)**
 - 💼 Open to **AI / ML internships**, freelance projects, and open-source collaboration
@@ -36,13 +36,11 @@
 ![LoRA / PEFT](https://img.shields.io/badge/LoRA%20%2F%20PEFT-6366F1?style=for-the-badge&logoColor=white)
 ![vLLM](https://img.shields.io/badge/vLLM-111827?style=for-the-badge&logoColor=00e0c6)
 
-### Machine Learning & Computer Vision
+### Deep Learning & Machine Learning
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=white)
 
 ### Backend, Vector DBs & MLOps
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
